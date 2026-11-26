@@ -43,6 +43,18 @@ Son güncelleme: 2026-11-26
 | gstack | https://github.com/garrytan/gstack | Claude Code'u sanal bir mühendislik ekibine çevirir: ürün, mimari, tasarım, kod inceleme, QA, güvenlik rolleri. Yazarı Garry Tan (projenin kendi tanıtımına göre). |
 | Karpathy'den esinlenen yönergeler | https://github.com/multica-ai/andrej-karpathy-skills | Tek bir `CLAUDE.md` dosyası. Andrej Karpathy'nin LLM ile kodlamadaki sık hatalara dair gözlemlerinden türetilmiş: varsayımla ilerleme, gereksiz karmaşıklık gibi sorunlara karşı. Küçük (9 dosya), okuması kolay. |
 
+## Tasarım ve arayüz skill'leri
+
+Kodlama ajanına daha iyi arayüz yaptıran skill ve tasarım dosyaları. Hepsi aynı derde cevap veriyor: ajanın "yapay zekâ işi, sıradan" görünen sayfalar üretmesini azaltmak.
+
+| Proje | Bağlantı | Ne işe yarar |
+|---|---|---|
+| Impeccable | https://github.com/pbakaus/impeccable | Ajana tasarım sözlüğü verir: `polish`, `bolder`, `critique`, `audit` gibi komutlar. Kurulum: `npx impeccable install`, sonra `/impeccable init`. Claude Code, Cursor, Codex ve birçok araçla çalışır. |
+| Taste Skill | https://github.com/Leonxlnx/taste-skill | Ajanın sıradan bir açılış sayfası yerine profesyonel şirket siteleri yapmasını hedefler. Kurulum: `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"` |
+| Awesome DESIGN.md | https://github.com/VoltAgent/awesome-design-md | Gerçek sitelerden çıkarılmış hazır `DESIGN.md` tasarım sistemi dosyaları. Projene kopyalayıp ajana "bu görünüme sahip bir sayfa yap" dersin. |
+| UI UX Pro Max | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | Birçok platform ve çerçeve için arayüz/UX tasarım zekâsı. Projeye göre komple bir tasarım sistemi üreten bir motor içerir. |
+| frontend-design (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/frontend-design | Anthropic'in kendi skill'i: yeni arayüz yaparken özgün estetik yön, tipografi ve sıradan şablon seçimlerinden kaçınma rehberi. Zaten Claude'da hazır, ayrıca kurmaya gerek yok. Komut: `npx skills add https://github.com/anthropics/skills --skill frontend-design` |
+
 ## Tek tek istenen skill'ler
 
 Komutlar `npx skills add <depo> --skill <ad>` biçiminde. Bunlar kendi bilgisayarında çalıştırılırsa betikleri ve dosyalarıyla birlikte kurulur.
