@@ -10,10 +10,12 @@ Son güncelleme: 2026-11-26
 
 | Proje | Bağlantı | Ne işe yarar |
 |---|---|---|
-| OmniRoute | https://github.com/cheaper-inference/OmniRoute | AI araçlarını (Claude Code, Cursor, Cline vb.) tek uca bağlayıp yüzlerce sağlayıcıya yönlendirir. Otomatik fallback, ücretsiz kotaları birleştirme, token sıkıştırma. Next.js + TypeScript, MIT. |
+| OmniRoute | https://github.com/cheaper-inference/OmniRoute (eski adres `diegosouzapw/OmniRoute` buraya yönlenir) | AI araçlarını (Claude Code, Cursor, Cline vb.) tek uca bağlayıp yüzlerce sağlayıcıya yönlendirir. Otomatik fallback, ücretsiz kotaları birleştirme, token sıkıştırma. Next.js + TypeScript, MIT. |
 | OpenJarvis (Stanford) | https://github.com/open-jarvis/OpenJarvis | Kendi donanımında çalışan kişisel yapay zekâ. Ollama, vLLM, llama.cpp destekler. Apache-2.0. Site: https://openjarvis.stanford.edu/ |
 | Open WebUI | https://github.com/open-webui/open-webui | Kendi sunucunda çalışan, internetsiz de kullanılabilen yapay zekâ sohbet arayüzü. Ollama ve OpenAI uyumlu API'lere bağlanır. |
 | AnythingLLM | https://github.com/Mintplex-Labs/anything-llm | Belgelerle sohbet, yapay zekâ ajanları, çok kullanıcılı hepsi bir arada uygulama. |
+| FreeLLMAPI | https://github.com/tashfeenahmed/freellmapi | Onlarca sağlayıcının ücretsiz kotalarını tek bir OpenAI uyumlu uçta toplayan yönlendirici. Anahtarlar şifreli saklanır, limit dolunca diğer sağlayıcıya geçer. Docker gerekir. Kurulum: https://freellmapi.co/install.sh betiği (önce oku), panel `localhost:3001`. **Not:** model listesini imzalı bir kaynaktan otomatik günceller, ücretsiz kurulum güncellemeleri 30 gün geç alır, yıllık ücretli plan var ($19/yıl). Sağlayıcıların kullanım şartları depoda ayrıca incelenmiş (`docs/en/architecture/00-high-level-index.md`). |
+| 9Router | https://github.com/decolua/9router | OmniRoute'a benzer: AI kodlama araçlarını 40'tan fazla sağlayıcıya bağlar, token tasarrufu ve otomatik fallback sağlar. Kurulum: `npm install -g 9router` ve `9router`, panel `localhost:20128`, araçlarda adres `http://localhost:20128/v1`. |
 | Headroom | https://github.com/headroomlabs-ai/headroom | Ajanın okuduğu çıktıları, logları ve geçmişi LLM'e gitmeden sıkıştırır, daha az token harcatır. Sıkıştırma kendi makinende yapılır. `pip install headroom-ai` |
 | claude-mem | https://github.com/thedotmack/claude-mem | Kodlama ajanlarının oturumlar arası hafızası. **Not:** kurulum hesap açtırır ve ödeme yöntemi isteyen 30 günlük deneme başlatır. |
 
