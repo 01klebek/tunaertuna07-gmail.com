@@ -31,6 +31,7 @@ Son güncelleme: 2026-11-26
 | Proje | Bağlantı | Ne işe yarar |
 |---|---|---|
 | Node.js | https://github.com/nodejs/node | JavaScript çalışma ortamının kaynak kodu. Çok büyük (~1 GB). Kullanmak için nodejs.org'daki hazır kurulum yeterli. |
+| REA (Reverse Engineer Anything) | https://github.com/morluto/rea | İkili dosyaları, uygulamaları ve çalışma anı davranışını tersine mühendislikle incelemek için tek bir MCP sunucusu. Site: https://rea.tools/. Güvenlik araştırması gibi amaçlar içindir, yalnızca izinli olduğun yazılımlar üzerinde kullan. |
 
 ## Skill koleksiyonları
 
@@ -38,6 +39,9 @@ Son güncelleme: 2026-11-26
 |---|---|---|
 | Superpowers | https://github.com/obra/superpowers | Kodlama ajanları için yazılım geliştirme yöntemi: beyin fırtınası, plan yazma, TDD, hata ayıklama, kod inceleme, git worktree, alt ajanlar (yaklaşık 15 skill). |
 | Remotion skills | https://github.com/remotion-dev/skills | Remotion (kodla video yapımı) projeleri için en iyi uygulamalar: altyazı, harita, çok ortamlı içerik vb. Kurulum: `npx skills add remotion-dev/skills` |
+| ECC | https://github.com/affaan-m/ECC | Kodlama ajanına planla, test et, uygula, incele, doğrula, hatırla döngüsünü kazandıran büyük bir sistem ve araç seti. Sadece resmi kanallardan kur (GitHub, `ecc-universal` npm paketi). Büyük bir paket (~5.000 dosya), kurmadan önce ne kuracağını incele. |
+| gstack | https://github.com/garrytan/gstack | Claude Code'u sanal bir mühendislik ekibine çevirir: ürün, mimari, tasarım, kod inceleme, QA, güvenlik rolleri. Yazarı Garry Tan (projenin kendi tanıtımına göre). |
+| Karpathy'den esinlenen yönergeler | https://github.com/multica-ai/andrej-karpathy-skills | Tek bir `CLAUDE.md` dosyası. Andrej Karpathy'nin LLM ile kodlamadaki sık hatalara dair gözlemlerinden türetilmiş: varsayımla ilerleme, gereksiz karmaşıklık gibi sorunlara karşı. Küçük (9 dosya), okuması kolay. |
 
 ## Tek tek istenen skill'ler
 
